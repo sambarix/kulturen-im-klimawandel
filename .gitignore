@@ -1,0 +1,6 @@
+# Heruntergeladene Daten: gehören MeteoSchweiz, BAFU, DWD und FAO. "python hole_daten.py" holt das Wetter neu.
+/daten/*
+!/daten/ertrag/
+__pycache__/
+*.teil
+*.db

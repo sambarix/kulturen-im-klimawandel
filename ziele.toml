@@ -1,0 +1,16 @@
+# Temperaturziele. Jeder Block ist ein Ziel, neue einfach darunter ergänzen.
+# Die Werte unten sind BEISPIELE zum Ausprobieren, keine Empfehlungen für die Praxis.
+
+[[temperaturziel]]
+name = "Beispiel 300 Gradtage"
+basis = 10          # °C, darunter zählt ein Tag nicht
+start = "01-01"     # Monat-Tag
+ziel = 300          # Gradtage
+hinweis = "Hier steht später, was zu tun ist"
+
+[[temperaturziel]]
+name = "Beispiel 600 Gradtage"
+basis = 10
+start = "01-01"
+ziel = 600
+hinweis = "Hier steht später, was zu tun ist"

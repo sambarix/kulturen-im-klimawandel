@@ -1,0 +1,61 @@
+# Welche Kulturen gerechnet werden. Pflanzenwerte kommen aus der PDB, hier steht nur, was vom Betrieb abhängt.
+# Alle Termine sind Startwerte für das Mittelland und dürfen angepasst werden.
+
+[boden]
+nfk = 160              # mm nutzbares Wasser pro m Boden, Lehm
+
+[[kultur]]
+name = "Kopfsalat"
+pflanze = "lactuca-sativa"
+start = "06-01"        # Pflanzung
+ernte = "07-15"
+wurzel_start = 0.10    # m
+
+[[kultur]]
+name = "Kartoffel"
+pflanze = "solanum-tuberosum"
+start = "04-15"
+ernte = "09-05"
+wurzel_start = 0.15
+
+[[kultur]]
+name = "Zuckermais"
+pflanze = "zea-mays-damaun-ks"
+start = "05-15"
+ernte = "08-20"
+wurzel_start = 0.15
+
+[[kultur]]
+name = "Körnermais"
+pflanze = "zea-mays-evolino-population"
+start = "05-01"
+ernte = "10-05"
+wurzel_start = 0.15
+
+[[kultur]]
+name = "Zwiebel"
+pflanze = "allium-cepa-waedenswiler"
+start = "04-01"
+ernte = "08-25"
+wurzel_start = 0.10
+
+[[kultur]]
+name = "Tomate, Freiland"
+pflanze = "solanum-lycopersicum"
+start = "05-15"
+ernte = "09-30"
+wurzel_start = 0.20
+
+[[kultur]]
+name = "Soja"
+pflanze = "glycine-max"
+start = "05-01"
+ernte = "09-20"
+wurzel_start = 0.15
+
+[[kultur]]
+name = "Apfel mit Gras"
+pflanze = "malus-domestica"
+start = "03-20"
+ernte = "10-10"
+mehrjaehrig = true     # Wurzeln sind schon ausgewachsen
