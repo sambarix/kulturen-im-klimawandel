@@ -27,6 +27,10 @@ Eine Darstellung, die auf dem Feld etwas taugt. Dazu Erfahrungswerte aus der Pra
 
 Der Kern hat auch bekannte Schwächen: Er übertreibt Ertragsverluste durch Trockenheit etwa ums Doppelte, und Schäden durch Nässe kennt er nicht. Wie wir das geprüft haben, steht in [KERN.md](KERN.md).
 
+## Wer kann mitmachen?
+
+Alle, die gerne mitdenken. Den Code schreibt die KI Claude zusammen mit Peter Müller, Programmieren muss also niemand können. Im Team geht es darum, wie die App aussieht, was sie wann zeigt und was in der Praxis wirklich hilft. Wer gerne programmiert, ist trotzdem willkommen.
+
 ## Ausprobieren
 
 Braucht Python 3.11 oder neuer.
